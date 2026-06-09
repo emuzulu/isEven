@@ -1,6 +1,8 @@
 # isEven
 A new algorithm that determines whether an integer is even or not. 
 
+![Logo very sigma redpill +100 aura](assets/logo.png)
+
 
 ## About the project. 
 
